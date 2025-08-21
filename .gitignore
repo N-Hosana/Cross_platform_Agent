@@ -1,0 +1,25 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# VS Code settings
+.vscode/
+
+# Environment / config files
+.env
+config.json
+
+# Logs
+*.log
+
+# Selenium drivers (if downloaded locally)
+drivers/
+geckodriver.log
+chromedriver.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
